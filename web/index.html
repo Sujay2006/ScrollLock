@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScrollLock — Watch the reel your friend sent. Never scroll the next one.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              400: '#818cf8',
+              500: '#6366f1',
+              600: '#4f46e5',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/80 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
+      <a href="#" class="flex items-center gap-2.5 font-semibold tracking-tight text-white">
+        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-sm font-bold shadow-lg shadow-indigo-600/30">SL</span>
+        <span class="text-lg">ScrollLock</span>
+      </a>
+      <nav class="hidden items-center gap-6 text-sm text-slate-400 sm:flex">
+        <a href="#features" class="transition hover:text-white">Features</a>
+        <a href="#how-it-works" class="transition hover:text-white">How It Works</a>
+        <a href="#faq" class="transition hover:text-white">Install &amp; Privacy</a>
+      </nav>
+      <a href="./downloads/ScrollLock-v1.0.apk" download class="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white shadow-md shadow-indigo-600/25 transition hover:bg-indigo-500">
+        Download APK
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="relative overflow-hidden px-4 pb-20 pt-16 sm:px-6 sm:pt-24">
+      <div class="pointer-events-none absolute inset-x-0 -top-40 -z-10 flex justify-center overflow-hidden blur-3xl">
+        <div class="h-80 w-[44rem] rounded-full bg-gradient-to-tr from-indigo-600/30 via-violet-500/20 to-cyan-500/20"></div>
+      </div>
+      <div class="mx-auto max-w-3xl text-center">
+        <span class="inline-flex items-center gap-2 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-3.5 py-1 text-xs font-medium text-indigo-300">
+          Android 8.0+ • 100% Local &amp; Private
+        </span>
+        <h1 class="mt-6 text-4xl font-extrabold tracking-tight text-white sm:text-6xl">
+          ScrollLock
+        </h1>
+        <p class="mt-5 text-lg text-slate-300 sm:text-xl">
+          Watch the reel your friend sent. Never scroll the next one.
+        </p>
+        <p class="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-slate-400 sm:text-base">
+          Keep your DMs, stories, and shared links open without falling into an endless short-video feed on Instagram, YouTube, Snapchat, Facebook, or TikTok.
+        </p>
+        <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <a href="./downloads/ScrollLock-v1.0.apk" download
+             class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-7 py-3.5 text-base font-semibold text-white shadow-lg shadow-indigo-600/30 transition hover:bg-indigo-500 sm:w-auto">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+            </svg>
+            Download APK (v1.0)
+          </a>
+          <a href="#how-it-works"
+             class="inline-flex w-full items-center justify-center rounded-xl border border-slate-800 bg-slate-900/70 px-6 py-3.5 text-base font-medium text-slate-200 transition hover:border-slate-700 hover:bg-slate-900 sm:w-auto">
+            See How It Works
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Cards -->
+    <section id="features" class="border-t border-slate-900 bg-slate-950/60 px-4 py-16 sm:px-6">
+      <div class="mx-auto max-w-6xl">
+        <div class="text-center">
+          <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Built for intentional watching</h2>
+          <p class="mt-2 text-sm text-slate-400 sm:text-base">Block the swipe, not the app.</p>
+        </div>
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:border-indigo-500/40">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/15 text-indigo-400">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-white">Multiple Schedules &amp; 1-Tap Toggle</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Create custom focus windows like 20:00–00:00 or deep-work blocks, and toggle protection anytime with one tap.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:border-indigo-500/40">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-white">Anti-Scroll Engine (IG/YT/Snap)</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Opens the first reel, Short, or Spotlight your friend sent—then instantly backs out if you try to scroll to the next one.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:border-indigo-500/40">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-white">Smart Break Budget (5/15/30m)</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Set a strict break allowance per schedule. Pause blocking for 5, 15, or 30 minutes from the notification, then auto-resume.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:border-indigo-500/40">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-500/15 text-cyan-400">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1V5zm10 0a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zM4 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1v-4zm10 0a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-white">Home Widget</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Glance at Active/Paused status and remaining break minutes right from your home screen with a 1-tap toggle.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="border-t border-slate-900 px-4 py-16 sm:px-6">
+      <div class="mx-auto max-w-5xl">
+        <div class="text-center">
+          <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">How it works</h2>
+          <p class="mt-2 text-sm text-slate-400 sm:text-base">Up and running in under a minute.</p>
+        </div>
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-indigo-600 text-sm font-bold text-white">1</span>
+            <h3 class="mt-4 text-lg font-semibold text-white">Set Schedule</h3>
+            <p class="mt-2 text-sm text-slate-400">
+              Pick the apps you want to guard (Instagram, YouTube, Snapchat, Facebook, TikTok), add focus windows, and set your break budget.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-indigo-600 text-sm font-bold text-white">2</span>
+            <h3 class="mt-4 text-lg font-semibold text-white">Allow Accessibility</h3>
+            <p class="mt-2 text-sm text-slate-400">
+              Enable ScrollLock in Android Accessibility &amp; Notification settings so it can detect vertical feed swipes in real time.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-indigo-600 text-sm font-bold text-white">3</span>
+            <h3 class="mt-4 text-lg font-semibold text-white">Stay Focused</h3>
+            <p class="mt-2 text-sm text-slate-400">
+              Watch the single reel or Short your friend sent. The moment you try to scroll to a second one, ScrollLock steps in and backs out.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install & Privacy FAQ -->
+    <section id="faq" class="border-t border-slate-900 bg-slate-950/60 px-4 py-16 sm:px-6">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-2xl font-bold tracking-tight text-white sm:text-3xl">Install &amp; Privacy FAQ</h2>
+        <div class="mt-8 space-y-4">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6">
+            <h3 class="text-base font-semibold text-white">How do I install the APK?</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Tap <strong class="text-slate-200">Download APK</strong> above. When opening <code class="rounded bg-slate-800 px-1.5 py-0.5 text-xs text-indigo-300">ScrollLock-v1.0.apk</code>, Android will prompt you to allow <strong class="text-slate-200">Install unknown apps</strong> for your browser or file manager. Enable that toggle, confirm Install, and open ScrollLock.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6">
+            <h3 class="text-base font-semibold text-white">Why does ScrollLock need Accessibility permission?</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Android's <code class="rounded bg-slate-800 px-1.5 py-0.5 text-xs text-indigo-300">AccessibilityService</code> lets ScrollLock detect when a short-video feed scrolls to a second item and trigger the Back action. ScrollLock runs <strong class="text-slate-200">100% locally on your device</strong>—zero analytics, zero servers, no network permission, and no personal data collection.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-900 px-4 py-8 text-center text-xs text-slate-500">
+    ScrollLock • Built for distraction-free Android focus.
+  </footer>
+</body>
+</html>

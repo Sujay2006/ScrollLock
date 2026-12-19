@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ScrollLock</string>
+    <string name="accessibility_service_description">Detects vertical short-video scrolling in guarded apps (Reels, Shorts, Spotlight, TikTok) and backs out after the first video. Runs 100% locally.</string>
+</resources>
