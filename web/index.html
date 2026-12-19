@@ -180,9 +180,15 @@
             </p>
           </div>
           <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6">
+            <h3 class="text-base font-semibold text-white">What if Google Play Protect shows a warning?</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Because ScrollLock is sideloaded directly outside the Play Store, Play Protect may show an "Unrecognized app" prompt. Tap <strong class="text-slate-200">More details → Install anyway</strong> to continue.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6">
             <h3 class="text-base font-semibold text-white">Why does ScrollLock need Accessibility permission?</h3>
             <p class="mt-2 text-sm leading-relaxed text-slate-400">
-              Android's <code class="rounded bg-slate-800 px-1.5 py-0.5 text-xs text-indigo-300">AccessibilityService</code> lets ScrollLock detect when a short-video feed scrolls to a second item and trigger the Back action. ScrollLock runs <strong class="text-slate-200">100% locally on your device</strong>—zero analytics, zero servers, no network permission, and no personal data collection.
+              Android's <code class="rounded bg-slate-800 px-1.5 py-0.5 text-xs text-indigo-300">AccessibilityService</code> is scoped strictly to Instagram, YouTube, Snapchat, Facebook, and TikTok so it can detect vertical short-video swipes and show the pause overlay. It runs <strong class="text-slate-200">100% locally on your device</strong>—zero analytics, zero servers, no network permission, and no personal data collection.
             </p>
           </div>
         </div>

@@ -15,9 +15,22 @@ android {
     versionName = "1.0"
   }
 
+  signingConfigs {
+    create("release") {
+      // Populate via gradle.properties or CI environment variables for release signing
+      storeFile = providers.gradleProperty("SCROLLLOCK_STORE_FILE").orNull?.let { file(it) }
+      storePassword = providers.gradleProperty("SCROLLLOCK_STORE_PASSWORD").orNull
+      keyAlias = providers.gradleProperty("SCROLLLOCK_KEY_ALIAS").orNull
+      keyPassword = providers.gradleProperty("SCROLLLOCK_KEY_PASSWORD").orNull
+    }
+  }
+
   buildTypes {
     release {
-      isMinifyEnabled = false
+      isMinifyEnabled = true
+      isShrinkResources = true
+      signingConfig = signingConfigs.findByName("release")?.takeIf { it.storeFile?.exists() == true }
+        ?: signingConfigs.getByName("debug")
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
     }
   }
